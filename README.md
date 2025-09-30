@@ -48,9 +48,5 @@ I'm detail-oriented, self-driven, and always looking for ways to improve. I thri
 ---
 
 
----
 
-
----
-
-Thanks for stopping by! I’m always exploring new ways to make data beautiful and meaningful.
+Thanks for stopping by! I’m always exploring new ways to make data beautiful and meaningful so please feel free to get in contact and let's talk!
