@@ -14,7 +14,8 @@ A data analytics enthusiast with a passion for transforming raw data into compel
 
 - 🔍 Excel analytics: formulas, pivot tables, conditional formatting, and dynamic dashboards  
 - 📊 Tableau & Power BI: interactive visualizations with filters, parameters, and calculated fields  
-- 🧠 SQL & MySQL Workbench: schema mapping, data cleaning, and advanced queries  
+- 🧠 SQL & MySQL Workbench: schema mapping, data cleaning, and advanced queries
+- 🐍 Python: comfortable using pandas for data cleaning and analysis, with growing confidence in building simple, reusable scripts to support my workflows 
 - 🛠️ Data storytelling: Markdown documentation, portfolio building, and visual branding
 
 ---
