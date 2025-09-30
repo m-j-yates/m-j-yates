@@ -3,6 +3,7 @@
 Turning Data into Impact, One Chart at a Time
 
 🚀 Who Am I? 
+
 Hi, I'm Meg—a data analytics enthusiast with a passion for transforming raw data into compelling stories. I blend technical precision with creative flair to build dashboards, write documentation, and design visuals that make insights shine. I've spent my working life in hospitality, serving and pouring to my hearts content, but the world is changing and it's time for me to change with it! I have a passion for consumer behaviour and trend analysis and application, I have an analytical and inquisitive brain, so data seemed like the perfect career to move to. I'm still learning and growing and excited for change!
 
 ---
