@@ -24,9 +24,11 @@ I'm detail-oriented, self-driven, and always looking for ways to improve. I thri
 
 - 🔍 Excel analytics: formulas, pivot tables, conditional formatting, and dynamic dashboards  
 - 📊 Tableau & Power BI: interactive visualizations with filters, parameters, and calculated fields  
-- 🧠 SQL & MySQL Workbench: schema mapping, data cleaning, and advanced queries
-- 🐍 Python: comfortable using pandas for data cleaning and analysis, with growing confidence in building simple, reusable scripts to support my workflows 
+- 🧠 SQL & MySQL Workbench: schema mapping, data cleaning, and advanced queries  
+- ☁️ Azure data services: hands-on experience with Azure SQL Database, Cosmos DB, Blob Storage, Synapse Analytics, and Data Lake—gained through Skillable labs and practice exam prep  
+- 🐍 Python: comfortable using pandas for data cleaning and analysis, with growing confidence in building simple, reusable scripts to support my workflows  
 - 🛠️ Data storytelling: Markdown documentation, portfolio building, and visual branding
+
 
 ---
 
